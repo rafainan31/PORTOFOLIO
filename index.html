@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Avicena</title>
+    <style> 
+ :root { 
+ --primary: #06b6d4; 
+ --secondary: #0f172a; 
+ --bg: #f9fafb; 
+ --text: #1e293b; 
+ } 
+ @media (prefers-color-scheme: dark) { 
+ :root { 
+ --bg: #0f172a; 
+ --text: #f1f5f9; 
+ --secondary: #1e293b; 
+ } 
+ } 
+ body { 
+ font-family: "Inter", sans-serif; 
+ margin: 0; 
+ padding: 0; 
+ background-color: var(--bg); 
+ color: var(--text); 
+ line-height: 1.6; 
+ } 
+ header { 
+ background: linear-gradient(135deg, var(--primary), #3b82f6);  color: white; 
+ padding: 2rem 1rem; 
+ text-align: center;
+ position: sticky; 
+ top: 0; 
+ z-index: 50; 
+ } 
+ header h1 { 
+ margin: 0 0 1rem 0; 
+ font-size: 1.8rem; 
+ } 
+ nav ul { 
+ list-style: none; 
+ padding: 0; 
+ display: flex; 
+ justify-content: center;  gap: 1.5rem; 
+ flex-wrap: wrap; 
+ margin: 0; 
+ } 
+ nav a { 
+ color: white; 
+ text-decoration: none;  font-weight: 600; 
+ transition: color 0.3s ease;  } 
+ nav a:hover { 
+ color: #facc15; 
+ } 
+ main { 
+ max-width: 1100px; 
+ margin: 2rem auto; 
+ padding: 1rem; 
+ } 
+ section { 
+ margin-bottom: 4rem;  } 
+ h2 { 
+ margin-bottom: 1rem;  font-size: 1.6rem; 
+ color: var(--primary);  } 
+ /* Hero */ 
+ #hero { 
+ text-align: center;
+ } 
+ #hero img { 
+ max-width: 100%; 
+ border-radius: 1rem; 
+ box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); 
+ } 
+ #hero figcaption { 
+ margin-top: 1rem; 
+ font-style: italic; 
+ } 
+ /* Tentang */ 
+ #tentang p { 
+ margin-bottom: 1rem; 
+ } 
+ aside { 
+ background-color: var(--secondary); 
+ color: white; 
+ padding: 1rem; 
+ border-radius: 0.75rem; 
+ margin-top: 1.5rem; 
+ } 
+ /* Proyek */ 
+ .project-grid { 
+ display: grid; 
+ grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));  gap: 1.5rem; 
+ } 
+ .project-item { 
+ background: white; 
+ border-radius: 0.75rem; 
+ padding: 1.2rem; 
+ text-align: center; 
+ transition: transform 0.3s ease, box-shadow 0.3s ease;  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); 
+ } 
+ @media (prefers-color-scheme: dark) { 
+ .project-item { 
+ background: #1e293b; 
+ } 
+ } 
+ .project-item:hover { 
+ transform: translateY(-6px);
+ box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);  } 
+ .project-item img { 
+ max-width: 100%; 
+ border-radius: 0.5rem; 
+ margin-bottom: 1rem; 
+ } 
+ /* Kontak */ 
+ address { 
+ font-style: normal; 
+ background: var(--secondary); 
+ color: white; 
+ padding: 1rem; 
+ border-radius: 0.75rem; 
+ } 
+ address a { 
+ color: #facc15; 
+ text-decoration: none; 
+ } 
+ /* Footer */ 
+ footer { 
+ text-align: center; 
+ padding: 1.5rem; 
+ background-color: var(--secondary);  color: white; 
+ margin-top: 2rem; 
+ } 
+ footer nav { 
+ margin-top: 0.5rem; 
+ } 
+ footer a { 
+ color: var(--primary); 
+ text-decoration: none; 
+ } 
+ </style>
+
+</head>
+<body>
+   <header>
+    <h1>Rafa Intinanzah Wibisono - Web Developer Junior</h1>
+    <nav>
+        <ul>
+            <li>
+                <a href="#tentang">Tentang</a>
+            </li>
+            <li>
+                <a href="proyek">Project</a>
+            </li>
+            <li>
+                <a href="kontak">Kontak</a>
+            </li>
+        </ul>
+    </nav>
+   </header>
+   <main>
+    <section id="hero">
+        <figure>
+            <img src="Rafagtgygy.jpg" alt="Foto Rafa" width="200">
+            <figcaption>
+                Sugeng Rawuh... Saya Rafa Intinanzah Wibisosno Mahasiswa Teknik Informatika Universitas Harkat Negeri
+            </figcaption>
+        </figure>
+    </section>
+
+    <section id="Tentang">
+        <article>
+            <h2>Tentang Saya</h2>
+            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+            <aside>
+            <h2>Keahliah</h2>
+            <h3>
+                <li>Python</li>
+                <li>HTML</li>
+                <li>CSS</li>
+            </h3>
+            </aside>
+        </article>
+    </section>
+
+    <section id="Kontak">
+        <h2>Hubungi Saya</h2>
+        <address>
+            Email:
+            <a href="mailto:Rafaintinazah31@gmail.com">https://www.instagram.com/xnnzh31/?next=%2F&hl=en</a>
+        </address>
+    </section>
+   </main>
+   <footer>
+        <p><time datetime="2025-10-02">2025</time> & copy; Rafa Intinanzah Wibisono.</p>
+        <nav>
+            <a href="#hero">Kembali Keatas</a>
+        </nav>
+   </footer> 
+</body>
+</html>
